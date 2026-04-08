@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exact Grid</title>
+<style>
+body{
+  margin:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  display:grid;
+  grid-template-columns: 200px 1fr 1fr 200px;
+  grid-template-rows: 160px 160px 160px;
+  gap:10px;
+  width:900px;
+}
+
+.item{border-radius:4px;}
+
+.green{background:#6dbb4a;}
+.red{background:#ef2b2d;}
+.yellow{background:#f2ab2e;}
+
+.left{
+  grid-row:1/4;
+  grid-column:1/2;
+}
+
+.top{
+  grid-row:1/2;
+  grid-column:2/4;
+}
+
+.top-right{
+  grid-row:1/2;
+  grid-column:4/5;
+}
+
+.mid-left{
+  grid-row:2/3;
+  grid-column:2/3;
+}
+
+.mid-right{
+  grid-row:2/3;
+  grid-column:3/4;
+}
+
+.right{
+  grid-row:2/4;
+  grid-column:4/5;
+}
+
+.bottom-left{
+  grid-row:3/4;
+  grid-column:2/3;
+}
+
+.bottom-mid{
+  grid-row:3/4;
+  grid-column:3/4;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="item green left"><center>A</center> </div>
+
+  <div class="item green top"><center>B</center></div>
+  <div class="item red top-right"><center>C</center></div>
+
+  <div class="item yellow mid-left"><center>D</center></div>
+  <div class="item red mid-right"><center>E</center></div>
+  <div class="item green right"><center>F</center></div>
+
+  <div class="item red bottom-left"><center>G</center></div>
+  <div class="item yellow bottom-mid"><center>H</center></div>
+</div>
+
+</body>
+</html>
